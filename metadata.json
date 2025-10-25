@@ -1,0 +1,5 @@
+{
+  "name": "AnimaMotion",
+  "description": "A web application designed to simulate controlling animatronics via a Bluetooth-like interface. It features user login, device pairing simulation, a remote control panel, configuration settings, and a system status dashboard.",
+  "requestFramePermissions": []
+}
